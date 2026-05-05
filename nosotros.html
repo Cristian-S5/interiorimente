@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros | Interiorimente</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .about-section {
+            padding: 100px 0;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .about-text p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .philosophy-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 80px;
+        }
+
+        .philosophy-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            border-bottom: 4px solid var(--primary);
+        }
+
+        .philosophy-card i {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .philosophy-card h3 {
+            margin-bottom: 1rem;
+        }
+
+        .philosophy-card p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 992px) {
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .philosophy-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">INTERIORI<span>MENTE</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="nosotros.html" class="active">Sobre Nosotros</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Sobre Nosotros</h1>
+                <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">Nuestra misión es transformar la relación que tienes con tu entorno.</p>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-image reveal">
+                        <div class="img-placeholder" style="height: 500px;">Espacio para Imagen de Marca / Diseñador</div>
+                    </div>
+                    <div class="about-text reveal">
+                        <h2>Nuestra Esencia</h2>
+                        <p>En Interiorimente, no solo diseñamos espacios; diseñamos experiencias vitales. Creemos firmemente que el entorno físico tiene un impacto directo en nuestra salud mental, emocional y física.</p>
+                        <p>A través de la <strong>Neuroarquitectura</strong>, aplicamos conocimientos científicos sobre cómo el cerebro percibe el espacio para crear ambientes que promuevan la calma, la creatividad y el bienestar general.</p>
+                        <p>Cada proyecto es una búsqueda de equilibrio entre la funcionalidad estética y la armonía psicológica, personalizada para cada persona y cada empresa.</p>
+                    </div>
+                </div>
+
+                <div class="philosophy-grid">
+                    <div class="philosophy-card reveal">
+                        <i class="fa-solid fa-brain"></i>
+                        <h3>Consciencia</h3>
+                        <p>Entendemos el porqué de cada decisión de diseño y cómo afectará a tu sistema nervioso.</p>
+                    </div>
+                    <div class="philosophy-card reveal" style="transition-delay: 0.1s;">
+                        <i class="fa-solid fa-leaf"></i>
+                        <h3>Bienestar</h3>
+                        <p>Priorizamos la salud del usuario, integrando elementos naturales y luz de forma estratégica.</p>
+                    </div>
+                    <div class="philosophy-card reveal" style="transition-delay: 0.2s;">
+                        <i class="fa-solid fa-heart"></i>
+                        <h3>Personalización</h3>
+                        <p>Cada mente es única, por lo tanto, cada espacio de Interiorimente también lo es.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="logo footer-logo">INTERIORI<span>MENTE</span></div>
+                    <p>Diseño de interiores con enfoque en neuroarquitectura consciente.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>(+598) 95 624408</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>mperera.design@gmail.com</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-brands fa-instagram"></i>
+                        <span>@interiorimente.uy</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Interiorimente. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

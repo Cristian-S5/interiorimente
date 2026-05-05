@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interiorimente | Diseño de Interiores & Neuroarquitectura</title>
+    <meta name="description" content="Diseño de interiores con enfoque en neuroarquitectura consciente en Uruguay. Creamos espacios que te hacen sentir bien.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Home Specific Styles */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            background: linear-gradient(135deg, #f8fbf9 0%, #ffffff 100%);
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -10%;
+            right: -5%;
+            width: 40%;
+            height: 60%;
+            background: radial-gradient(circle, rgba(147, 205, 185, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .hero-logo {
+            font-size: 3.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .hero-text {
+            font-size: 1.5rem;
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+            line-height: 1.5;
+            font-weight: 300;
+            text-align: center;
+            width: 100%;
+        }
+
+        .hero-text strong {
+            color: var(--text-main);
+            font-weight: 500;
+        }
+
+        .hero-btns {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+
+        /* Featured Services */
+        .featured-services {
+            background: var(--white);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-header .underline {
+            width: 60px;
+            height: 3px;
+            background: var(--primary);
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2.5rem;
+        }
+
+        .service-card {
+            background: var(--bg-light);
+            padding: 3rem 2rem;
+            border-radius: var(--border-radius);
+            transition: var(--transition);
+            border: 1px solid transparent;
+            text-align: center;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            background: var(--white);
+            box-shadow: var(--shadow);
+            border-color: var(--primary-light);
+        }
+
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 992px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero-logo {
+                font-size: 2.5rem;
+            }
+            .hero-text {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">INTERIORI<span>MENTE</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-logo">INTERIORI<span>MENTE</span></h1>
+                    <p class="hero-text">
+                        Tu hogar debería hacerte sentir bien. Todos los días. <br>
+                        <strong>Diseño de interiores con enfoque en neuroarquitectura consciente, personalizado y pensado para vos.</strong>
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#contacto" class="btn btn-primary">Contáctanos</a>
+                        <a href="portfolio.html" class="btn btn-outline">Portfolio</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-services">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Servicios Destacados</h2>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="services-grid">
+                    <div class="service-card reveal">
+                        <i class="fa-solid fa-comments"></i>
+                        <h3>Consultoría</h3>
+                        <p>Orientación segura y acertada para quienes desean rediseñar sus espacios de forma independiente.</p>
+                    </div>
+                    <div class="service-card reveal" style="transition-delay: 0.2s;">
+                        <i class="fa-solid fa-pen-ruler"></i>
+                        <h3>Proyecto de Diseño</h3>
+                        <p>Proyecto ejecutivo completo con planos técnicos, renders y guía de compras para iniciar tu obra.</p>
+                    </div>
+                    <div class="service-card reveal" style="transition-delay: 0.4s;">
+                        <i class="fa-solid fa-key"></i>
+                        <h3>Llave en Mano</h3>
+                        <p>Despreocupación total. Nos ocupamos de todo, desde el diseño hasta la ejecución final de la obra.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="cta" style="background: var(--bg-light); padding: 100px 0;">
+            <div class="container reveal">
+                <div class="contact-wrapper" style="max-width: 800px; margin: 0 auto; background: white; padding: 3rem; border-radius: var(--border-radius); box-shadow: var(--shadow);">
+                    <h2 style="font-size: 2.2rem; margin-bottom: 1.5rem; text-align: center;">¿Listo para transformar tu espacio?</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 2.5rem; text-align: center;">
+                        Contanos sobre tu proyecto y descubrí cómo la neuroarquitectura puede mejorar tu día a día.
+                    </p>
+                    
+                    <form action="#" class="contact-form">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
+                            <div class="form-group">
+                                <label for="name" style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Nombre</label>
+                                <input type="text" id="name" name="name" placeholder="Tu nombre" style="width: 100%; padding: 0.8rem 1rem; border: 1px solid #eee; border-radius: 8px; font-family: inherit;">
+                            </div>
+                            <div class="form-group">
+                                <label for="email" style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Email</label>
+                                <input type="email" id="email" name="email" placeholder="tu@email.com" style="width: 100%; padding: 0.8rem 1rem; border: 1px solid #eee; border-radius: 8px; font-family: inherit;">
+                            </div>
+                        </div>
+                        <div class="form-group" style="margin-bottom: 1.5rem;">
+                            <label for="service" style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Servicio de interés</label>
+                            <select id="service" name="service" style="width: 100%; padding: 0.8rem 1rem; border: 1px solid #eee; border-radius: 8px; font-family: inherit; background: white;">
+                                <option value="consultoria">Consultoría</option>
+                                <option value="proyecto">Proyecto de Diseño</option>
+                                <option value="llave">Llave en Mano</option>
+                            </select>
+                        </div>
+                        <div class="form-group" style="margin-bottom: 2rem;">
+                            <label for="message" style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Mensaje</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Contanos un poco sobre lo que tenés en mente..." style="width: 100%; padding: 0.8rem 1rem; border: 1px solid #eee; border-radius: 8px; font-family: inherit; resize: vertical;"></textarea>
+                        </div>
+                        <div style="text-align: center;">
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar Mensaje</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="logo footer-logo">INTERIORI<span>MENTE</span></div>
+                    <p>Diseño de interiores con enfoque en neuroarquitectura consciente. Creamos espacios que inspiran y sanan.</p>
+                    <div class="social-links" style="display: flex; gap: 15px; margin-top: 1rem;">
+                        <a href="https://instagram.com/interiorimente.uy" target="_blank" style="color: var(--primary); font-size: 1.5rem;"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Montevideo, Uruguay</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>(+598) 95 624408</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>mperera.design@gmail.com</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-brands fa-instagram"></i>
+                        <span>@interiorimente.uy</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Interiorimente. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
